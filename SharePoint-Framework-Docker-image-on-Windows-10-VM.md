@@ -20,7 +20,7 @@ This article assumes you have a basic knowledge of Azure VMs, dockers and ShareP
 ![](https://github.com/AlgoNinja/win10docker-spfx/blob/master/02.PNG)
 
 4. Shut down the Docker Service from the System Tray and launch it again with administrator privileges from the desktop short cut.
-
+<img src="https://github.com/AlgoNinja/win10docker-spfx/blob/master/03.PNG" width="50%" height="50%">
 ![](https://github.com/AlgoNinja/win10docker-spfx/blob/master/03.PNG)
 ![](https://github.com/AlgoNinja/win10docker-spfx/blob/master/04.PNG)
 
@@ -42,7 +42,7 @@ This article assumes you have a basic knowledge of Azure VMs, dockers and ShareP
 
 ![](https://github.com/AlgoNinja/win10docker-spfx/blob/master/08.PNG)
 
-8. Once the project is ready run the `gulp serve` command and the access the SharePoint workbench from the host VM at **https://localhost:5432/workbench**.
+8. Once the project is ready run the `gulp serve` command in the container and the access the SharePoint workbench from the host VM at **https://localhost:5432/workbench**.
 
 ![](https://github.com/AlgoNinja/win10docker-spfx/blob/master/09.PNG)
 
