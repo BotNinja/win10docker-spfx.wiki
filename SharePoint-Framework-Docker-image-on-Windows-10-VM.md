@@ -4,7 +4,10 @@ So Waldek did an amazing job of creating a [Docker image](https://github.com/wal
 He explained this on a Mac and I thought to give it a shot on a **Windows 10 (Enterprise) VM** inside **Azure** as most of the enterprise customers would be following this approach. This path led me to few challenges and this wiki talks about those challenges and their resolution.
 
 
-This article assumes you have a some knowledge of dockers and SharePoint Framework Developement. Also go and check Waldek's [blog](https://blog.mastykarz.nl/sharepoint-framework-docker/) and [SharePoint PnP Webcast](https://dev.office.com/blogs/using-docker-in-sharepoint-framework-development) for a demo.
+This article assumes you have a basic knowledge of Azure VMs, dockers and SharePoint Framework Developement. Also go and check Waldek's [blog](https://blog.mastykarz.nl/sharepoint-framework-docker/) and [SharePoint PnP Webcast](https://dev.office.com/blogs/using-docker-in-sharepoint-framework-development) for a demo.
 
 ## Lets do it
-1. Lets create a Windows 10 VM inside Azure. I am used [Azure Lab Services](https://docs.microsoft.com/en-us/azure/lab-services/) (formally known as DevTest Labs) using **Visual Studio Community 2017 on Windows 10 Enterprise N (x64)** base image.
+1. Create a Windows 10 VM inside Azure. I have used [Azure Lab Services](https://docs.microsoft.com/en-us/azure/lab-services/) (formally known as DevTest Labs) using **Visual Studio Community 2017 on Windows 10 Enterprise N (x64)** as base image.
+**Note:** Make sure you choose a 4 core CPU (e.g. D4S_V3 which is 4 Core and 16 GB) other wise Linux container wont run inside the Windows 10 VM and you will get following error: Failed to start the virtual machine 'MobyLinuxVM' because one of the Hyper-V components is not running.
+
+
