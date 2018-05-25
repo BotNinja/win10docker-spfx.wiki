@@ -24,7 +24,7 @@ This article assumes you have a basic knowledge of Azure VMs, dockers and ShareP
 ![](https://github.com/AlgoNinja/win10docker-spfx/blob/master/03.PNG)
 ![](https://github.com/AlgoNinja/win10docker-spfx/blob/master/04.PNG)
 
-5. Oncee Docker service is running, launch Windows PowerShell with Administrative privileges. Run following commands to download Waldek's image and run as Container.
+5. Once Docker service is running, launch Windows PowerShell with Administrative privileges. Run following commands to download Waldek's image and run as Container.
 
 `cd .\projects\spfx-helloworld\`
 `docker run -it --rm --name spfx-helloworld -v /c/projects/spfx-helloworld:/usr/app/spfx -p 5432:5432 -p 4321:4321 -p 35729:35729 waldekm/spfx`
