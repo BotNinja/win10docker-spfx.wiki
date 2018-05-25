@@ -19,7 +19,7 @@ This article assumes you have a basic knowledge of Azure VMs, dockers and ShareP
 
 <img src="https://github.com/AlgoNinja/win10docker-spfx/blob/master/02.PNG" width="50%" height="50%">
 
-4. Shut down the Docker Service from the System Tray and launch it again with administrator privileges from the desktop short cut.
+4. Shut down the **Docker** service from the **System Tray** and launch it again from the desktop with **administrator** privileges.
 
 <img src="https://github.com/AlgoNinja/win10docker-spfx/blob/master/03.PNG" width="50%" height="50%">
 <img src="https://github.com/AlgoNinja/win10docker-spfx/blob/master/04.PNG" width="50%" height="50%">
