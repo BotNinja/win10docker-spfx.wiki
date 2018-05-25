@@ -3,4 +3,4 @@ So Waldek did an amazing job of creating a [Docker image](https://github.com/wal
 He explained this on a Mac and I thought to give it a shot on a Windows 10 (Enterprise) VM inside Azure as most of the enterprise customers would be following this approach. This path led me to few challenges and this wiki talks about those challenges and their resolution.
 
 
-This article assumes you have a some knowledge of dockers and SharePoint Framework Developement. Also go and check Waldek's [blog](https://blog.mastykarz.nl/sharepoint-framework-docker/) and [SharePoint PnP Webcast](https://dev.office.com/blogs/using-docker-in-sharepoint-framework-development).
+This article assumes you have a some knowledge of dockers and SharePoint Framework Developement. Also go and check Waldek's [blog](https://blog.mastykarz.nl/sharepoint-framework-docker/) and [SharePoint PnP Webcast](https://dev.office.com/blogs/using-docker-in-sharepoint-framework-development) for a demo.
