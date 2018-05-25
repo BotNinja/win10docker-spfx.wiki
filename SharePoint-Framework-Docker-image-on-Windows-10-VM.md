@@ -15,8 +15,19 @@ This article assumes you have a basic knowledge of Azure VMs, dockers and ShareP
 
 2. Log on to the Azure VM and download and install [Docker for Windows](https://www.docker.com/docker-windows). You might be asked to logout and log back in.
 
-3. Docker will ask you to enable Hyper-V and Containers features. Hit **Ok** and it will restart the VM too.
+3. After installation, Docker will ask you to enable Hyper-V and Containers features. Hit **Ok** and it will restart the VM too.
 
 ![](https://github.com/AlgoNinja/win10docker-spfx/blob/master/02.PNG)
 
-4. Shut down the Docker Service and Launch it again as an administrator.
+4. Shut down the Docker Service from the System Tray and launch it again with administrator privileges from the desktop short cut.
+
+![](https://github.com/AlgoNinja/win10docker-spfx/blob/master/03.PNG)![](https://github.com/AlgoNinja/win10docker-spfx/blob/master/04.PNG)
+
+5. Launch Windows PowerShell with Administrative privileges. Run following commands to download Waldek's image and run as Container.
+
+`cd .\projects\spfx-helloworld\
+docker run -it --rm --name spfx-helloworld -v /c/projects/spfx-helloworld:/usr/app/spfx -p 5432:5432 -p 4321:4321 -p 35729:35729 waldekm/spfx`
+
+**Note:**
+
+6. 
