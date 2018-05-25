@@ -30,10 +30,9 @@ This article assumes you have a basic knowledge of Azure VMs, dockers and ShareP
 
 `docker run -it --rm --name spfx-helloworld -v /c/projects/spfx-helloworld:/usr/app/spfx -p 5432:5432 -p 4321:4321 -p 35729:35729 waldekm/spfx`
 
-**Note:** You will be asked to share the drive. Please select **Share it**. And then provide the Windows 10 VM's password too.
+**Note:** You will be asked to share the host drive. Please select **Share it**. And then provide the Windows 10 VM's password too.
 ![](https://github.com/AlgoNinja/win10docker-spfx/blob/master/05.PNG)
 ![](https://github.com/AlgoNinja/win10docker-spfx/blob/master/06.PNG)
-
 
 6. You will see the SPFx image will be downloaded from the github and then it will be ran inside a container.
 
