@@ -27,6 +27,7 @@ This article assumes you have a basic knowledge of Azure VMs, dockers and ShareP
 5. Once Docker service is running, launch Windows PowerShell with Administrative privileges. Run following commands to download Waldek's image and run as Container.
 
 `cd .\projects\spfx-helloworld\`
+
 `docker run -it --rm --name spfx-helloworld -v /c/projects/spfx-helloworld:/usr/app/spfx -p 5432:5432 -p 4321:4321 -p 35729:35729 waldekm/spfx`
 
 **Note:** You will be asked to share the drive. Please select **Share it**. And then provide the Windows 10 VM's password too.
