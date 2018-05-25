@@ -40,4 +40,12 @@ This article assumes you have a basic knowledge of Azure VMs, dockers and ShareP
 
 7. You can create a new project by the running `yo @microsoft/sharepoint` command and all the files will be stored at c:\Projects\spfx-webpart which can be accessed on the Host VM(Windows 10 VM) via Visual Studio Code to [start the developement](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/web-parts/get-started/build-a-hello-world-web-part).
 
+![](https://github.com/AlgoNinja/win10docker-spfx/blob/master/08.PNG)
+
 8. Once the project is ready run the `gulp serve` command and the access the SharePoint workbench from the host VM at **https://localhost:5432/workbench**.
+
+![](https://github.com/AlgoNinja/win10docker-spfx/blob/master/09.PNG)
+
+
+
+
