@@ -24,18 +24,18 @@ This article assumes you have a basic knowledge of Azure VMs, dockers and ShareP
 <img src="https://github.com/AlgoNinja/win10docker-spfx/blob/master/03.PNG" width="50%" height="50%">
 <img src="https://github.com/AlgoNinja/win10docker-spfx/blob/master/04.PNG" width="50%" height="50%">
 
-5. Once Docker service is running, launch Windows PowerShell with Administrative privileges. Run following commands to download Waldek's image and run as Container.
+5. Once Docker service is running, launch Windows **PowerShell** with **Administrative** privileges. Goto the project folder and run following command to download Waldek's image and run as Container.
 
 `cd .\projects\spfx-helloworld\`
 
 `docker run -it --rm --name spfx-helloworld -v /c/projects/spfx-helloworld:/usr/app/spfx -p 5432:5432 -p 4321:4321 -p 35729:35729 waldekm/spfx`
 
-**Note:** You will be asked to share the host drive. Please select **Share it**. And then provide the Windows 10 VM's password too.
+**Note:** You will be asked to share the host drive. Please select **Share it**. And then also provide the Windows 10 VM's password.
 
 <img src="https://github.com/AlgoNinja/win10docker-spfx/blob/master/05.PNG" width="50%" height="50%">
 <img src="https://github.com/AlgoNinja/win10docker-spfx/blob/master/06.PNG" width="50%" height="50%">
 
-6. You will see the SPFx image will be downloaded from the github. This might take few minutes. Once the image is done downloading it will ran inside a container and you will be given the command prompt of the linux VM(which has all the SPFx dev tools installed). 
+6. You will see the SPFx image is being downloaded from the github. This might take few minutes for the first time. Once the image is done downloading it will ran inside a container and you will be given the command prompt of the linux VM(which has all the SPFx dev tools pre-installed). 
 
 ![](https://github.com/AlgoNinja/win10docker-spfx/blob/master/07.PNG)
 
