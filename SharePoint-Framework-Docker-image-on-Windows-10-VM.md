@@ -17,7 +17,7 @@ This article assumes you have a basic knowledge of Azure VMs, dockers and ShareP
 
 3. After installation, Docker will ask you to enable Hyper-V and Containers features in the Win10 VM. Hit **Ok** and it will restart the VM too.
 
-<img src="https://github.com/AlgoNinja/win10docker-spfx/blob/master/02.PNG" width="50%" height="50%">
+<img src="https://github.com/AlgoNinja/win10docker-spfx/blob/master/02.PNG" width="75%" height="75%">
 
 4. Shut down the **Docker** service from the **System Tray** and launch it again from the desktop with **administrator** privileges.
 
