@@ -34,7 +34,7 @@ This article assumes you have a basic knowledge of Azure VMs, dockers and ShareP
 ![](https://github.com/AlgoNinja/win10docker-spfx/blob/master/05.PNG)
 ![](https://github.com/AlgoNinja/win10docker-spfx/blob/master/06.PNG)
 
-6. You will see the SPFx image will be downloaded from the github. This might take few minutes. Once the image is done downloading it will ran inside a container and you will be given the command prompt of the linux VM(which has all the SPFx dev tools installed) and also the host drives's c:\Projects\spfx-helloworld folder is mapped to /user/app/spfx folder in the container to persist the files.
+6. You will see the SPFx image will be downloaded from the github. This might take few minutes. Once the image is done downloading it will ran inside a container and you will be given the command prompt of the linux VM(which has all the SPFx dev tools installed) and also the host drives's **c:\Projects\spfx-helloworld** folder is mapped to **/user/app/spfx** folder in the container to persist the files beyond container's life.
 
 ![](https://github.com/AlgoNinja/win10docker-spfx/blob/master/07.PNG)
 
