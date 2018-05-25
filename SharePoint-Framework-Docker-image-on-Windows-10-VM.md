@@ -9,8 +9,14 @@ This article assumes you have a basic knowledge of Azure VMs, dockers and ShareP
 ## Lets do it
 1. Create a Windows 10 VM inside Azure. I have used [Azure Lab Services](https://docs.microsoft.com/en-us/azure/lab-services/) (formally known as DevTest Labs) using **Visual Studio Community 2017 on Windows 10 Enterprise N (x64)** as base image.
 
-**Note:** Make sure you choose a **4 Core CPU** (e.g. D4S_V3 which is 4 Core & 16 GB) other wise Linux container wont run inside the Windows 10 VM and you will get error: _Failed to start the virtual machine 'MobyLinuxVM' because one of the Hyper-V components is not running_. [See details here](https://github.com/docker/for-win/issues/574).
+**Note:** Make sure you choose a **4 Core CPU** (e.g. D4S_V3 which is 4 Core & 16 GB in size) other wise Linux container wont run inside the Windows 10 VM and you will get error: _Failed to start the virtual machine 'MobyLinuxVM' because one of the Hyper-V components is not running_. [See details here](https://github.com/docker/for-win/issues/574).
 
 ![](https://github.com/AlgoNinja/win10docker-spfx/blob/master/01.PNG)
 
-2. Hello
+2. Log on to the Azure VM and download and install [Docker for Windows](https://www.docker.com/docker-windows). You might be asked to logout and log back in.
+
+3. Docker will ask you to enable Hyper-V and Containers features. Hit **Ok** and it will restart the VM too.
+
+![](https://github.com/AlgoNinja/win10docker-spfx/blob/master/02.PNG)
+
+4. Shut down the Docker Service and Launch it again as an administrator.
