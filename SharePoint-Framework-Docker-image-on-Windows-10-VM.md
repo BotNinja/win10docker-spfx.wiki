@@ -1,5 +1,5 @@
 ## Background
-Waldek Mastykarz did an amazing job of creating a [Docker image](https://github.com/waldekmastykarz/docker-spfx) for SharePoint Framework developement which helps in saving a lot of time for developers in terms of preparing the dev environment and running/loading up that environment everyday. 
+[Waldek Mastykarz](https://github.com/waldekmastykarz) did an amazing job of creating a [Docker image](https://github.com/waldekmastykarz/docker-spfx) for SharePoint Framework developement which helps in saving a lot of time for developers in terms of preparing the dev environment and running/loading up that environment everyday. 
 
 He explained this on a Mac and I thought to give it a shot on a **Windows 10 (Enterprise) VM** inside **Azure** as most of the enterprise customers would be following this approach. This path led me to few challenges and this wiki talks about those challenges and their resolution.
 
