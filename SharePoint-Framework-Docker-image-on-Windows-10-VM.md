@@ -45,9 +45,12 @@ This article assumes you have a basic knowledge of Azure VMs, dockers and ShareP
 
 ![](https://github.com/AlgoNinja/win10docker-spfx/blob/master/08.PNG)
 
-8. Once the project is ready run the `gulp serve` command in the container and the access the SharePoint workbench from the host VM at **https://localhost:5432/workbench**.
+8. Once the project is ready run the `gulp serve` command in the container and the access then SharePoint workbench to test the web part from the host VM at **https://localhost:5432/workbench**.
 
 ![](https://github.com/AlgoNinja/win10docker-spfx/blob/master/09.PNG)
+
+
+Thats it :o).
 
 
 
