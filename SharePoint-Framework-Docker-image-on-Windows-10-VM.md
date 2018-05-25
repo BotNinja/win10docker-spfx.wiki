@@ -13,11 +13,11 @@ This article assumes you have a basic knowledge of Azure VMs, dockers and ShareP
 
 ![](https://github.com/AlgoNinja/win10docker-spfx/blob/master/01.PNG)
 
-2. Log on to the Azure VM and download and install [Docker for Windows](https://www.docker.com/docker-windows). You might be asked to logout and log back in.
+2. Log on to the newly created Azure Win10 VM and download and install [Docker for Windows](https://www.docker.com/docker-windows). You might be asked to logout and log back in to complete the installation.
 
-3. After installation, Docker will ask you to enable Hyper-V and Containers features. Hit **Ok** and it will restart the VM too.
+3. After installation, Docker will ask you to enable Hyper-V and Containers features in the Win10 VM. Hit **Ok** and it will restart the VM too.
 
-![](https://github.com/AlgoNinja/win10docker-spfx/blob/master/02.PNG)
+<img src="https://github.com/AlgoNinja/win10docker-spfx/blob/master/02.PNG" width="50%" height="50%">
 
 4. Shut down the Docker Service from the System Tray and launch it again with administrator privileges from the desktop short cut.
 
