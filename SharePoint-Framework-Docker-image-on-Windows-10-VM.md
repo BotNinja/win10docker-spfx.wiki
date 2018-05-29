@@ -33,7 +33,7 @@ This article assumes you have a basic knowledge of Azure VMs, dockers and ShareP
 **Note:** You will be asked to share the host drive. Please select **Share it**. And then also provide the Windows 10 VM's password.
 
 <img src="https://github.com/AlgoNinja/win10docker-spfx/blob/master/05.PNG" width="50%" height="50%">
-<img src="https://github.com/AlgoNinja/win10docker-spfx/blob/master/06.PNG" width="50%" height="50%">
+<img src="https://github.com/AlgoNinja/win10docker-spfx/blob/master/06.PNG" width="75%" height="75%">
 
 6. You will see the SPFx image is being downloaded from the github. This might take few minutes for the first time. Once the image is done downloading it will ran inside a container and you will be given the command prompt of the linux VM(which has all the SPFx dev tools pre-installed). 
 
