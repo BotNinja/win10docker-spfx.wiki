@@ -21,7 +21,7 @@ This article assumes you have a basic knowledge of Azure VMs, dockers and ShareP
 
 4. Shut down the **Docker** service from the **System Tray** and launch it again from the desktop with **administrator** privileges.
 
-<img src="https://github.com/AlgoNinja/win10docker-spfx/blob/master/03.PNG" width="50%" height="50%">
+<img src="https://github.com/AlgoNinja/win10docker-spfx/blob/master/03.PNG" width="75%" height="75%">
 <img src="https://github.com/AlgoNinja/win10docker-spfx/blob/master/04.PNG" width="50%" height="50%">
 
 5. Once Docker service is running, launch Windows **PowerShell** with **Administrative** privileges. Goto the project folder and run following command to download Waldek's image and run as Container.
